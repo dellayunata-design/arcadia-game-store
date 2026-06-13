@@ -1,6 +1,7 @@
 /* ============================================================
    ARCADIA GAME STORE - Data produk
    Semua game di bawah ini fiktif (dibuat untuk keperluan demo).
+   Field `art` menunjuk ke ilustrasi SVG di js/art.js.
    ============================================================ */
 
 const PRODUCTS = [
@@ -13,6 +14,7 @@ const PRODUCTS = [
     hargaCoret: 459000,
     rating: 4.9,
     badge: "Terlaris",
+    art: "cyber",
     g1: "#00e5ff",
     g2: "#7c4dff"
   },
@@ -25,6 +27,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.7,
     badge: "Baru",
+    art: "fps",
     g1: "#ff2bd6",
     g2: "#ff6b35"
   },
@@ -37,6 +40,7 @@ const PRODUCTS = [
     hargaCoret: 329000,
     rating: 4.8,
     badge: null,
+    art: "strategy",
     g1: "#f5a623",
     g2: "#d0021b"
   },
@@ -49,6 +53,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.6,
     badge: "Baru",
+    art: "adventure",
     g1: "#ff9a8b",
     g2: "#6a11cb"
   },
@@ -61,6 +66,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.9,
     badge: "Terlaris",
+    art: "katana",
     g1: "#434343",
     g2: "#7c4dff"
   },
@@ -73,6 +79,7 @@ const PRODUCTS = [
     hargaCoret: 499000,
     rating: 4.5,
     badge: null,
+    art: "racing",
     g1: "#00c853",
     g2: "#00e5ff"
   },
@@ -85,6 +92,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.4,
     badge: null,
+    art: "horror",
     g1: "#0052d4",
     g2: "#43c6ac"
   },
@@ -97,6 +105,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.6,
     badge: "Baru",
+    art: "fighting",
     g1: "#e53935",
     g2: "#ff9800"
   },
@@ -109,6 +118,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.7,
     badge: null,
+    art: "business",
     g1: "#ffb347",
     g2: "#ff5e62"
   },
@@ -121,6 +131,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.8,
     badge: "Terlaris",
+    art: "runner",
     g1: "#11998e",
     g2: "#38ef7d"
   },
@@ -133,6 +144,7 @@ const PRODUCTS = [
     hargaCoret: null,
     rating: 4.9,
     badge: "Terlaris",
+    art: "moba",
     g1: "#7f00ff",
     g2: "#e100ff"
   },
@@ -145,6 +157,7 @@ const PRODUCTS = [
     hargaCoret: 25000,
     rating: 4.5,
     badge: null,
+    art: "puzzle",
     g1: "#fc6076",
     g2: "#ff9a44"
   }
@@ -156,6 +169,7 @@ const VOUCHERS = [
     nama: "Voucher ARCADIA 50.000",
     harga: 50000,
     bonus: "Bonus 2.000 Arcade Point",
+    art: "voucher",
     g1: "#00e5ff",
     g2: "#0052d4"
   },
@@ -164,6 +178,7 @@ const VOUCHERS = [
     nama: "Voucher ARCADIA 100.000",
     harga: 100000,
     bonus: "Bonus 6.000 Arcade Point",
+    art: "voucher",
     g1: "#7c4dff",
     g2: "#ff2bd6"
   },
@@ -172,6 +187,7 @@ const VOUCHERS = [
     nama: "Voucher ARCADIA 300.000",
     harga: 300000,
     bonus: "Bonus 25.000 Arcade Point",
+    art: "voucher",
     g1: "#f5a623",
     g2: "#ff4d6d"
   }
@@ -190,6 +206,7 @@ const PREORDERS = [
     genre: "DLC Ekspansi - RPG",
     rilis: "2026-08-17T00:00:00+07:00",
     rilisLabel: "17 Agustus 2026",
+    art: "preorder",
     g1: "#00e5ff",
     g2: "#1a2980"
   },
@@ -198,6 +215,7 @@ const PREORDERS = [
     genre: "FPS Taktis - Sekuel",
     rilis: "2026-10-28T00:00:00+07:00",
     rilisLabel: "28 Oktober 2026",
+    art: "preorder",
     g1: "#ff2bd6",
     g2: "#7c4dff"
   },
@@ -206,6 +224,7 @@ const PREORDERS = [
     genre: "MMORPG",
     rilis: "2026-12-25T00:00:00+07:00",
     rilisLabel: "25 Desember 2026",
+    art: "preorder",
     g1: "#38ef7d",
     g2: "#0052d4"
   }

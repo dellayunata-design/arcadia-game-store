@@ -208,7 +208,7 @@ function cardHTML(p, delay) {
     <div class="cover" style="--g1:${p.g1};--g2:${p.g2}">
       ${p.badge ? `<span class="badge-tag">${p.badge}</span>` : ""}
       ${diskon ? `<span class="off-tag">-${diskon}%</span>` : ""}
-      <span class="cover-initial">${inisial(p.nama)}</span>
+      ${p.art ? gameArt(p.art) : `<span class="cover-initial">${inisial(p.nama)}</span>`}
     </div>
     <div class="card-body">
       <div class="card-meta">
@@ -417,7 +417,7 @@ function initLayanan() {
       (v, i) => `
       <article class="game-card reveal" style="transition-delay:${i * 80}ms">
         <div class="cover" style="--g1:${v.g1};--g2:${v.g2}">
-          <span class="cover-initial">${rupiah(v.harga).replace(",00", "").replace("Rp", "")}</span>
+          ${gameArt(v.art)}
         </div>
         <div class="card-body">
           <div class="card-meta"><span class="cat-chip">Voucher</span></div>
@@ -440,7 +440,7 @@ function initLayanan() {
       (po, i) => `
       <article class="game-card po-card reveal" style="transition-delay:${i * 80}ms">
         <div class="cover" style="--g1:${po.g1};--g2:${po.g2}">
-          <span class="cover-initial">${inisial(po.nama)}</span>
+          ${gameArt(po.art)}
         </div>
         <div class="card-body">
           <div class="card-meta"><span class="cat-chip">Pre-Order</span></div>
