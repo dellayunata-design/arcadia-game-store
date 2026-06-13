@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARCADIA | Tentang Kami - Profil, FAQ, Kontak</title>
+  <meta name="description" content="Kenalan dengan ARCADIA: profil toko, pertanyaan yang sering diajukan, dan cara menghubungi kami.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1526'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2300e5ff'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="ARCADIA Beranda">
+        <svg viewBox="0 0 24 24" fill="none" stroke="url(#gradLogo)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <defs>
+            <linearGradient id="gradLogo" x1="0" y1="0" x2="24" y2="24">
+              <stop offset="0" stop-color="#00e5ff"/>
+              <stop offset="1" stop-color="#ff2bd6"/>
+            </linearGradient>
+          </defs>
+          <path d="M6 12h4m-2-2v4M15 11h.01M18 13h.01M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/>
+        </svg>
+        <span class="brand-arc">ARC</span><span class="brand-neon">ADIA</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li class="dropdown">
+          <a href="index.html" class="nav-link">Beranda
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="index.html#promo">Promo Spesial</a></li>
+            <li><a href="index.html#terbaru">Rilis Terbaru</a></li>
+            <li><a href="index.html#terlaris">Paling Laris</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="produk.html" class="nav-link">Produk
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="produk.html#pc">Game PC</a></li>
+            <li><a href="produk.html#konsol">Game Konsol</a></li>
+            <li><a href="produk.html#mobile">Game Mobile</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="layanan.html" class="nav-link">Layanan
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="layanan.html#topup">Top Up Game</a></li>
+            <li><a href="layanan.html#voucher">Voucher Game</a></li>
+            <li><a href="layanan.html#preorder">Pre-Order</a></li>
+          </ul>
+        </li>
+        <li class="dropdown active">
+          <a href="tentang.html" class="nav-link">Tentang
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="tentang.html#profil">Profil Toko</a></li>
+            <li><a href="tentang.html#faq">FAQ</a></li>
+            <li><a href="tentang.html#kontak">Kontak Kami</a></li>
+          </ul>
+        </li>
+        <li class="dropdown" id="menuRegister">
+          <a href="register.html" class="nav-link">Register
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="register.html#daftar">Buat Akun Baru</a></li>
+            <li><a href="register.html#login">Masuk / Login</a></li>
+            <li><a href="register.html#member">Member VIP</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="cartBtn" aria-label="Buka keranjang">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ================= HEADER HALAMAN ================= -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Tentang Kami</span>
+      <h1>Dari Gamer, <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">Untuk Gamer</span></h1>
+      <p>ARCADIA dibangun oleh orang-orang yang paham rasanya nabung demi game impian.</p>
+    </div>
+  </section>
+
+  <!-- ================= PROFIL ================= -->
+  <section class="section" id="profil">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="sec-head">
+            <span class="eyebrow">Profil Toko</span>
+            <h2>Cerita ARCADIA</h2>
+            <div class="bar"></div>
+          </div>
+          <p>ARCADIA berdiri tahun 2021 dari sebuah kamar kos di Tangerang. Berawal dari jualan voucher game ke teman-teman satu kampus, kini ARCADIA melayani lebih dari 12.500 member aktif di seluruh Indonesia.</p>
+          <p>Misi kami sederhana: setiap gamer berhak mendapatkan game original dengan harga yang masuk akal, proses yang cepat, dan layanan yang ramah. Tidak ada akun abal-abal, tidak ada kode bodong, semua 100% legal.</p>
+          <p>Setiap pembelian di ARCADIA juga menyumbang 1% untuk program "Main Bareng", kegiatan donasi konsol dan game edukasi ke panti asuhan.</p>
+        </div>
+        <div class="about-stats">
+          <div class="about-stat reveal"><strong>2021</strong><span>Tahun Berdiri</span></div>
+          <div class="about-stat reveal"><strong>12.500+</strong><span>Member Aktif</span></div>
+          <div class="about-stat reveal"><strong>98.7%</strong><span>Transaksi Sukses</span></div>
+          <div class="about-stat reveal"><strong>30 Detik</strong><span>Rata-rata Respons</span></div>
+        </div>
+      </div>
+
+      <div class="values">
+        <div class="value-card reveal">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Terpercaya</h3>
+          <p>Semua produk bersumber resmi dari distributor dan publisher. Garansi penuh jika kode tidak bisa dipakai.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Super Cepat</h3>
+          <p>Sistem otomatis memproses pesananmu dalam hitungan detik, kapan pun kamu belanja, bahkan jam 3 pagi.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Komunitas Dulu</h3>
+          <p>Kami tumbuh bersama komunitas. Event mabar bulanan, giveaway, dan program donasi adalah bagian dari DNA kami.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Sering Ditanyakan</span>
+        <h2>FAQ</h2>
+        <div class="bar"></div>
+        <p class="sub">Pertanyaan yang paling sering masuk ke tim support kami. Klik untuk lihat jawabannya.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">Berapa lama kode game dikirim setelah pembayaran?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><p>Untuk 95% transaksi, kode dikirim otomatis ke email kamu dalam waktu kurang dari 1 menit setelah pembayaran terkonfirmasi. Sisanya maksimal 15 menit saat trafik sedang tinggi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Apakah game yang dijual original dan legal?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><p>100% original. Semua kode game dan voucher bersumber langsung dari distributor resmi. Kami tidak menjual akun sharing atau kode hasil region abuse.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Metode pembayaran apa saja yang tersedia?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><p>Kami menerima transfer bank (BCA, Mandiri, BRI, BNI), e-wallet (GoPay, OVO, DANA, ShopeePay), QRIS, dan minimarket (Indomaret, Alfamart).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Bagaimana jika kode yang saya terima tidak bisa dipakai?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><p>Tenang, ada garansi penuh. Hubungi support dengan menyertakan bukti, dan kami akan ganti kode baru atau refund 100% maksimal 1x24 jam setelah laporan diverifikasi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Apa keuntungan jadi member ARCADIA?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><p>Member mendapatkan Arcade Point setiap transaksi yang bisa ditukar diskon, akses promo khusus member, prioritas antrean support, dan voucher ulang tahun. Daftar gratis di halaman Register.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KONTAK ================= -->
+  <section class="section" id="kontak">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Kontak Kami</span>
+        <h2>Ngobrol Langsung dengan Tim Kami</h2>
+        <div class="bar"></div>
+        <p class="sub">Ada pertanyaan, saran, atau kendala? Kirim pesan lewat form ini atau datang langsung ke basecamp kami.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="ci-card reveal">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Basecamp</strong>
+              <span>Ruko Pixel Point Blok A2, Gading Serpong, Tangerang, Banten 15810</span>
+            </div>
+          </div>
+          <div class="ci-card reveal">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>halo@arcadia-store.id</span>
+            </div>
+          </div>
+          <div class="ci-card reveal">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>WhatsApp Support</strong>
+              <span>+62 812-0000-1337 (24 jam)</span>
+            </div>
+          </div>
+          <div class="ci-card reveal">
+            <div class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Jam Operasional Toko Fisik</strong>
+              <span>Senin - Sabtu, 10.00 - 21.00 WIB</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="panel-card glow" id="contactForm">
+          <div class="field">
+            <label for="cNama">Nama Kamu</label>
+            <input type="text" id="cNama" placeholder="Nama lengkap">
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input type="text" id="cEmail" placeholder="nama@email.com">
+          </div>
+          <div class="field">
+            <label for="cPesan">Pesan</label>
+            <textarea id="cPesan" placeholder="Tulis pertanyaan atau masukanmu di sini..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-block">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h5>ARCADIA</h5>
+          <p>Toko game digital dengan misi sederhana: bikin semua orang bisa main game favoritnya dengan harga masuk akal dan proses secepat kilat.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" aria-label="Youtube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.92 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+            <a href="#" aria-label="Discord"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M7.5 7.2c1.4-.6 2.9-.9 4.5-.9s3.1.3 4.5.9M7 16.8c1.5.6 3.2 1 5 1s3.5-.4 5-1"/><path d="M15.5 17.5l1 2c2-.7 3.5-1.6 4.5-3 0-5-1.5-8.5-3-10.5-1.4-.5-2.7-.8-4-.9l-.7 1.6M8.5 17.5l-1 2c-2-.7-3.5-1.6-4.5-3 0-5 1.5-8.5 3-10.5 1.4-.5 2.7-.8 4-.9l.7 1.6"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h5>Menu</h5>
+          <div class="footer-links">
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="layanan.html">Layanan</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="register.html">Register</a>
+          </div>
+        </div>
+        <div>
+          <h5>Bantuan</h5>
+          <div class="footer-links">
+            <a href="tentang.html#faq">FAQ</a>
+            <a href="tentang.html#kontak">Hubungi Kami</a>
+            <a href="layanan.html#topup">Cara Top Up</a>
+            <a href="register.html#member">Keuntungan Member</a>
+          </div>
+        </div>
+        <div>
+          <h5>Newsletter</h5>
+          <p>Dapatkan info promo dan rilis game terbaru langsung di email kamu.</p>
+          <form class="news-form">
+            <input type="email" placeholder="Email kamu" aria-label="Email newsletter">
+            <button type="submit" class="btn btn-sm">Ikuti</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright 2026 ARCADIA Game Store. Dibuat untuk tugas pembelajaran web.</span>
+        <span>HTML - CSS - JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= DRAWER KERANJANG ================= -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+    <div class="cart-head">
+      <h4>KERANJANG</h4>
+      <button class="icon-btn" id="closeCart" aria-label="Tutup keranjang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total-row"><span>Total</span><strong id="cartTotal">Rp 0</strong></div>
+      <button class="btn btn-block" id="checkoutBtn">Checkout Sekarang</button>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL CHECKOUT ================= -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal">
+      <div class="big-ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h4>PESANAN BERHASIL</h4>
+      <p>Terima kasih! Pesananmu sedang diproses dan kode game akan dikirim ke email kamu.</p>
+      <p class="order-id" id="orderId">ARC-XXXXXX</p>
+      <button class="btn btn-block" id="closeModal">Oke, Mantap!</button>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
